@@ -890,3 +890,10 @@ global:
 ## E. Important Validation Note
 
 This document consolidates the supplied deployment notes. Validate the final network mappings, CNI plugin types, service definitions, MTU settings and CLB runtime behaviour against the actual deployed manifests before architecture sign-off.
+
+
+---
+### IMAGES to use
+
+<img width="1705" height="3907" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/e9d22c61-e7d0-48d7-b850-33da2ce6b923" />
+
